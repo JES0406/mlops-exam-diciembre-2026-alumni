@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: mlops-exam-api
-        image: mlops-exam-api:latest
+        image: ${{ env.IMAGE_API }}
         ports:
         - name: metrics
           containerPort: 5500 
