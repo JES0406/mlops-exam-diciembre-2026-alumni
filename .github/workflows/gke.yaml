@@ -64,7 +64,7 @@ jobs:
             {{- end }}
           
       - name: Push API Docker Image
-        run: docker push ${env.IMAGE_API}
+        run: docker push ${ env.IMAGE_API }
         
       # ----------------------------------------------------------------------
       # 2. WEB: CONSTRUCCIÓN, ESCANEO Y PUSH
@@ -96,7 +96,7 @@ jobs:
             {{- end }}
 
       - name: Push Web Docker Image
-        run: docker push ${env.IMAGE_WEB}
+        run: docker push ${ env.IMAGE_WEB }
       
       - name: Deploy to GKE
         run: |
