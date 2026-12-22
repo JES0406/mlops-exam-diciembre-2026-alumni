@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: mlops-exam-web
-        image: ${{ env.IMAGE_WEB }}
+        image: gcr.io/mlops-icai-a2265f/mlops-exam-web:latest
         ports:
         - containerPort: 8501
         env:
